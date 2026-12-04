@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T08:36:17+05:30",
-  "since": null,
-  "mornings": 0,
+  "updated_at": "2026-12-04T10:51:35+05:30",
+  "since": "2026-12-04",
+  "mornings": 1,
   "open": {
-    "n": 0,
-    "correct": 0,
-    "accuracy": null,
-    "baseline_correct": 0,
-    "baseline_accuracy": null
+    "n": 27,
+    "correct": 17,
+    "accuracy": 0.6296,
+    "baseline_correct": 17,
+    "baseline_accuracy": 0.6296
   },
   "close": {
     "n": 0,
@@ -17,7 +17,203 @@
     "baseline_correct": 0,
     "baseline_accuracy": null
   },
-  "days": [],
-  "per_stock": [],
+  "days": [
+    {
+      "date": "2026-12-04",
+      "n": 27,
+      "correct": 17
+    }
+  ],
+  "per_stock": [
+    {
+      "ticker": "ADANIENT",
+      "name": "Adani Enterprises",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "ADANIGREEN",
+      "name": "Adani Green Energy",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "ASIANPAINT",
+      "name": "Asian Paints",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "AXISBANK",
+      "name": "Axis Bank",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "BAJAJFINSV",
+      "name": "Bajaj Finserv",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "BAJFINANCE",
+      "name": "Bajaj Finance",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "BHARTIARTL",
+      "name": "Bharti Airtel",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "CIPLA",
+      "name": "Cipla",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "ETERNAL",
+      "name": "Eternal Limited",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "HDFCBANK",
+      "name": "HDFC Bank",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "HINDUNILVR",
+      "name": "Hindustan Unilever",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "ICICIBANK",
+      "name": "ICICI Bank",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "INFY",
+      "name": "Infosys",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "ITC",
+      "name": "ITC",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "LT",
+      "name": "Larsen & Toubro",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "MARUTI",
+      "name": "Maruti Suzuki",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "M_M",
+      "name": "Mahindra & Mahindra",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "ONGC",
+      "name": "Oil & Natural Gas Corporation",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "POWERGRID",
+      "name": "Power Grid Corporation of India",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "RELIANCE",
+      "name": "Reliance Industries",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "SBI",
+      "name": "State Bank of India",
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "ticker": "SUNPHARMA",
+      "name": "Sun Pharmaceutical",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "TCS",
+      "name": "Tata Consultancy Services",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "TITAN",
+      "name": "Titan Company",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "ULTRACEMCO",
+      "name": "UltraTech Cement",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    {
+      "ticker": "VEDL",
+      "name": "Vedanta",
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    }
+  ],
   "excluded_late": 281
 }
