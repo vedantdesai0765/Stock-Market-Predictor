@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T09:36:24+05:30",
+  "updated_at": "2026-12-14T22:46:41+05:30",
   "since": "2026-12-04",
   "mornings": 1,
   "open": {
@@ -215,5 +215,5 @@
       "accuracy": 1.0
     }
   ],
-  "excluded_late": 415
+  "excluded_late": 444
 }
