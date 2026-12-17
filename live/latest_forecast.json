@@ -3,15 +3,15 @@
   "status": "ok",
   "target_date": "2026-12-17",
   "based_on": "2026-12-16",
-  "generated_at": "2026-12-17T13:51:21+05:30",
+  "generated_at": "2026-12-17T14:23:59+05:30",
   "on_time": false,
   "summary": {
     "total": 30,
-    "covered": 28,
-    "higher": 28,
+    "covered": 30,
+    "higher": 30,
     "lower": 0,
-    "unavailable": 2,
-    "coverage_pct": 93.3
+    "unavailable": 0,
+    "coverage_pct": 100.0
   },
   "market": [
     {
@@ -737,8 +737,52 @@
       "ticker": "AXISBANK",
       "name": "Axis Bank",
       "sector": "Financial Services",
-      "available": false,
-      "reason": "Latest price is from 2026-12-15, expected 2026-12-16."
+      "available": true,
+      "prev_close": 1440.0,
+      "expected_open_price": 1447.49,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.8482,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +1.26% on average",
+          "direction": "up",
+          "weight": 0.416
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.17% overnight",
+          "direction": "up",
+          "weight": 0.345
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 23.8 (-6.4%)",
+          "direction": "up",
+          "weight": 0.099
+        }
+      ],
+      "close": {
+        "prob_up": 0.5583,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
     },
     {
       "ticker": "KOTAKBANK",
@@ -1509,8 +1553,52 @@
       "ticker": "CIPLA",
       "name": "Cipla",
       "sector": "Healthcare & Pharma",
-      "available": false,
-      "reason": "Latest price is from 2026-12-15, expected 2026-12-16."
+      "available": true,
+      "prev_close": 1508.4,
+      "expected_open_price": 1515.79,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.8267,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +1.26% on average",
+          "direction": "up",
+          "weight": 0.367
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.17% overnight",
+          "direction": "up",
+          "weight": 0.305
+        },
+        {
+          "key": "stock",
+          "label": "The stock's own trend",
+          "detail": "Stock -0.96% yesterday, RSI 67",
+          "direction": "down",
+          "weight": 0.162
+        }
+      ],
+      "close": {
+        "prob_up": 0.5576,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
     }
   ],
   "model": {
