@@ -3,15 +3,15 @@
   "status": "ok",
   "target_date": "2026-12-18",
   "based_on": "2026-12-17",
-  "generated_at": "2026-12-18T13:37:33+05:30",
+  "generated_at": "2026-12-18T14:18:29+05:30",
   "on_time": false,
   "summary": {
     "total": 30,
-    "covered": 23,
-    "higher": 23,
+    "covered": 30,
+    "higher": 30,
     "lower": 0,
-    "unavailable": 7,
-    "coverage_pct": 76.7
+    "unavailable": 0,
+    "coverage_pct": 100.0
   },
   "market": [
     {
@@ -788,15 +788,103 @@
       "ticker": "KOTAKBANK",
       "name": "Kotak Mahindra Bank",
       "sector": "Financial Services",
-      "available": false,
-      "reason": "Latest price is from 2026-12-16, expected 2026-12-17."
+      "available": true,
+      "prev_close": 518.9,
+      "expected_open_price": 522.27,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.9324,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.82% on average",
+          "direction": "up",
+          "weight": 0.489
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +3.19% overnight",
+          "direction": "up",
+          "weight": 0.349
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 20.4 (-14.3%)",
+          "direction": "up",
+          "weight": 0.134
+        }
+      ],
+      "close": {
+        "prob_up": 0.5977,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
     },
     {
       "ticker": "M_M",
       "name": "Mahindra & Mahindra",
       "sector": "Automobile",
-      "available": false,
-      "reason": "Latest price is from 2026-12-16, expected 2026-12-17."
+      "available": true,
+      "prev_close": 3492.4,
+      "expected_open_price": 3515.1,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.9306,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.82% on average",
+          "direction": "up",
+          "weight": 0.496
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +3.19% overnight",
+          "direction": "up",
+          "weight": 0.354
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 20.4 (-14.3%)",
+          "direction": "up",
+          "weight": 0.136
+        }
+      ],
+      "close": {
+        "prob_up": 0.5992,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
     },
     {
       "ticker": "BAJFINANCE",
@@ -853,15 +941,103 @@
       "ticker": "HINDUNILVR",
       "name": "Hindustan Unilever",
       "sector": "Consumer & FMCG",
-      "available": false,
-      "reason": "Latest price is from 2026-12-16, expected 2026-12-17."
+      "available": true,
+      "prev_close": 2167.0,
+      "expected_open_price": 2180.87,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.9259,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.82% on average",
+          "direction": "up",
+          "weight": 0.483
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +3.19% overnight",
+          "direction": "up",
+          "weight": 0.345
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 20.4 (-14.3%)",
+          "direction": "up",
+          "weight": 0.133
+        }
+      ],
+      "close": {
+        "prob_up": 0.6028,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Moderate",
+          "tested_accuracy": 0.6160872874904847,
+          "tested_n": 15764
+        }
+      }
     },
     {
       "ticker": "MARUTI",
       "name": "Maruti Suzuki",
       "sector": "Automobile",
-      "available": false,
-      "reason": "Latest price is from 2026-12-16, expected 2026-12-17."
+      "available": true,
+      "prev_close": 13507.0,
+      "expected_open_price": 13594.8,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.9302,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.82% on average",
+          "direction": "up",
+          "weight": 0.498
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +3.19% overnight",
+          "direction": "up",
+          "weight": 0.356
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 20.4 (-14.3%)",
+          "direction": "up",
+          "weight": 0.137
+        }
+      ],
+      "close": {
+        "prob_up": 0.5952,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
     },
     {
       "ticker": "SUNPHARMA",
@@ -1173,8 +1349,52 @@
       "ticker": "BAJAJFINSV",
       "name": "Bajaj Finserv",
       "sector": "Financial Services",
-      "available": false,
-      "reason": "Latest price is from 2026-12-16, expected 2026-12-17."
+      "available": true,
+      "prev_close": 1855.0,
+      "expected_open_price": 1866.87,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.9235,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.82% on average",
+          "direction": "up",
+          "weight": 0.475
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +3.19% overnight",
+          "direction": "up",
+          "weight": 0.339
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 20.4 (-14.3%)",
+          "direction": "up",
+          "weight": 0.13
+        }
+      ],
+      "close": {
+        "prob_up": 0.5997,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
     },
     {
       "ticker": "BEL",
@@ -1231,15 +1451,103 @@
       "ticker": "ASIANPAINT",
       "name": "Asian Paints",
       "sector": "Consumer Durables",
-      "available": false,
-      "reason": "Latest price is from 2026-12-16, expected 2026-12-17."
+      "available": true,
+      "prev_close": 2559.4,
+      "expected_open_price": 2575.78,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.9247,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.82% on average",
+          "direction": "up",
+          "weight": 0.479
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +3.19% overnight",
+          "direction": "up",
+          "weight": 0.342
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 20.4 (-14.3%)",
+          "direction": "up",
+          "weight": 0.132
+        }
+      ],
+      "close": {
+        "prob_up": 0.5976,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
     },
     {
       "ticker": "APOLLOHOSP",
       "name": "Apollo Hospitals Enterprise",
       "sector": "Healthcare & Pharma",
-      "available": false,
-      "reason": "Latest price is from 2026-12-16, expected 2026-12-17."
+      "available": true,
+      "prev_close": 9575.5,
+      "expected_open_price": 9635.83,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.9195,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.82% on average",
+          "direction": "up",
+          "weight": 0.462
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +3.19% overnight",
+          "direction": "up",
+          "weight": 0.33
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 20.4 (-14.3%)",
+          "direction": "up",
+          "weight": 0.127
+        }
+      ],
+      "close": {
+        "prob_up": 0.5911,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
     },
     {
       "ticker": "CIPLA",
