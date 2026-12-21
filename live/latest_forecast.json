@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "status": "ok",
-  "target_date": "2026-12-18",
-  "based_on": "2026-12-17",
-  "generated_at": "2026-12-18T14:18:29+05:30",
+  "target_date": "2026-12-21",
+  "based_on": "2026-12-18",
+  "generated_at": "2026-12-21T14:17:26+05:30",
   "on_time": false,
   "summary": {
     "total": 30,
@@ -18,54 +18,54 @@
       "key": "sp500",
       "label": "S&P 500",
       "region": "United States",
-      "change_pct": 3.19,
-      "level": 7196.6,
-      "session": "2026-12-17",
+      "change_pct": 1.46,
+      "level": 7301.33,
+      "session": "2026-12-18",
       "available": true
     },
     {
       "key": "vix",
       "label": "VIX",
       "region": "US volatility index",
-      "change_pct": -14.26,
-      "level": 20.38,
-      "session": "2026-12-17",
+      "change_pct": -14.67,
+      "level": 17.39,
+      "session": "2026-12-18",
       "available": true
     },
     {
       "key": "n225",
       "label": "Nikkei 225",
       "region": "Japan",
-      "change_pct": 0.67,
-      "level": 60168.13,
-      "session": "2026-12-18",
+      "change_pct": 0.95,
+      "level": 61055.46,
+      "session": "2026-12-21",
       "available": true
     },
     {
       "key": "ks11",
       "label": "KOSPI",
       "region": "South Korea",
-      "change_pct": -0.16,
-      "level": 5145.57,
-      "session": "2026-12-18",
+      "change_pct": 1.21,
+      "level": 5212.94,
+      "session": "2026-12-21",
       "available": true
     },
     {
       "key": "twii",
       "label": "Taiex",
       "region": "Taiwan",
-      "change_pct": 1.99,
-      "level": 39030.44,
-      "session": "2026-12-18",
+      "change_pct": 1.15,
+      "level": 38879.71,
+      "session": "2026-12-21",
       "available": true
     },
     {
       "key": "hsi",
       "label": "Hang Seng",
       "region": "Hong Kong",
-      "change_pct": 0.78,
-      "level": 22043.61,
-      "session": "2026-12-18",
+      "change_pct": 0.14,
+      "level": 22037.53,
+      "session": "2026-12-21",
       "available": true
     }
   ],
@@ -75,11 +75,11 @@
       "name": "Tata Consultancy Services",
       "sector": "Information Technology",
       "available": true,
-      "prev_close": 2495.0,
-      "expected_open_price": 2510.97,
+      "prev_close": 2540.0,
+      "expected_open_price": 2554.48,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9272,
+      "prob_up": 0.8822,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -91,27 +91,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.487
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.348
+          "weight": 0.442
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.134
+          "weight": 0.195
+        },
+        {
+          "key": "stock",
+          "label": "The stock's own trend",
+          "detail": "Stock +1.80% yesterday, RSI 50",
+          "direction": "up",
+          "weight": 0.183
         }
       ],
       "close": {
-        "prob_up": 0.6259,
+        "prob_up": 0.6086,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -126,11 +126,11 @@
       "name": "Reliance Industries",
       "sector": "Oil, Gas & Energy",
       "available": true,
-      "prev_close": 1244.0,
-      "expected_open_price": 1252.21,
+      "prev_close": 1246.0,
+      "expected_open_price": 1252.98,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9412,
+      "prob_up": 0.8701,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -142,33 +142,33 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.455
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.325
+          "weight": 0.48
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.125
+          "weight": 0.212
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.187
         }
       ],
       "close": {
-        "prob_up": 0.627,
+        "prob_up": 0.591,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
-          "level": "Moderate",
-          "tested_accuracy": 0.6160872874904847,
-          "tested_n": 15764
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
         }
       }
     },
@@ -177,11 +177,11 @@
       "name": "Infosys",
       "sector": "Information Technology",
       "available": true,
-      "prev_close": 1095.2,
-      "expected_open_price": 1102.1,
+      "prev_close": 1098.9,
+      "expected_open_price": 1104.94,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9229,
+      "prob_up": 0.8684,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -193,27 +193,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.473
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.338
+          "weight": 0.486
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.13
+          "weight": 0.215
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.189
         }
       ],
       "close": {
-        "prob_up": 0.6186,
+        "prob_up": 0.6007,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -228,11 +228,11 @@
       "name": "HDFC Bank",
       "sector": "Financial Services",
       "available": true,
-      "prev_close": 877.5,
-      "expected_open_price": 883.12,
+      "prev_close": 876.45,
+      "expected_open_price": 880.92,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9236,
+      "prob_up": 0.8387,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -244,27 +244,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.475
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.339
+          "weight": 0.492
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.131
+          "weight": 0.217
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.191
         }
       ],
       "close": {
-        "prob_up": 0.5906,
+        "prob_up": 0.5679,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -279,11 +279,11 @@
       "name": "State Bank of India",
       "sector": "Financial Services",
       "available": true,
-      "prev_close": 1082.8,
-      "expected_open_price": 1089.84,
+      "prev_close": 1112.0,
+      "expected_open_price": 1118.34,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9361,
+      "prob_up": 0.8782,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -295,27 +295,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.475
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.339
+          "weight": 0.454
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.13
+          "weight": 0.2
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.176
         }
       ],
       "close": {
-        "prob_up": 0.5943,
+        "prob_up": 0.5632,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -330,11 +330,11 @@
       "name": "ITC",
       "sector": "Consumer & FMCG",
       "available": true,
-      "prev_close": 304.4,
-      "expected_open_price": 306.38,
+      "prev_close": 305.0,
+      "expected_open_price": 306.59,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9302,
+      "prob_up": 0.8474,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -346,27 +346,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.498
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.356
+          "weight": 0.519
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.137
+          "weight": 0.229
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.202
         }
       ],
       "close": {
-        "prob_up": 0.5908,
+        "prob_up": 0.5726,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -381,11 +381,11 @@
       "name": "Adani Enterprises",
       "sector": "Metals & Mining",
       "available": true,
-      "prev_close": 2401.7,
-      "expected_open_price": 2417.31,
+      "prev_close": 2385.8,
+      "expected_open_price": 2399.16,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9343,
+      "prob_up": 0.8719,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -397,27 +397,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.482
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.344
+          "weight": 0.474
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.132
+          "weight": 0.209
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.184
         }
       ],
       "close": {
-        "prob_up": 0.6423,
+        "prob_up": 0.6312,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -432,11 +432,11 @@
       "name": "Vedanta",
       "sector": "Metals & Mining",
       "available": true,
-      "prev_close": 226.36,
-      "expected_open_price": 227.81,
+      "prev_close": 230.74,
+      "expected_open_price": 231.96,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9245,
+      "prob_up": 0.8519,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -448,33 +448,33 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.478
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.341
+          "weight": 0.536
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.131
+          "weight": 0.237
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.208
         }
       ],
       "close": {
-        "prob_up": 0.6124,
+        "prob_up": 0.5791,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
-          "level": "Moderate",
-          "tested_accuracy": 0.6160872874904847,
-          "tested_n": 15764
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
         }
       }
     },
@@ -483,11 +483,11 @@
       "name": "Eternal Limited",
       "sector": "Consumer & FMCG",
       "available": true,
-      "prev_close": 412.35,
-      "expected_open_price": 415.03,
+      "prev_close": 410.25,
+      "expected_open_price": 412.47,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9319,
+      "prob_up": 0.8612,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -499,27 +499,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.491
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.351
+          "weight": 0.511
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.135
+          "weight": 0.226
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.198
         }
       ],
       "close": {
-        "prob_up": 0.5921,
+        "prob_up": 0.5795,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -534,11 +534,11 @@
       "name": "Adani Green Energy",
       "sector": "Power & Renewables",
       "available": true,
-      "prev_close": 1112.8,
-      "expected_open_price": 1120.03,
+      "prev_close": 1122.9,
+      "expected_open_price": 1129.19,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9342,
+      "prob_up": 0.8713,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -550,278 +550,23 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.482
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.345
+          "weight": 0.476
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.133
-        }
-      ],
-      "close": {
-        "prob_up": 0.6303,
-        "call": "HIGHER",
-        "baseline_call": "HIGHER",
-        "confidence": {
-          "level": "Moderate",
-          "tested_accuracy": 0.6160872874904847,
-          "tested_n": 15764
-        }
-      }
-    },
-    {
-      "ticker": "ICICIBANK",
-      "name": "ICICI Bank",
-      "sector": "Financial Services",
-      "available": true,
-      "prev_close": 1659.5,
-      "expected_open_price": 1670.45,
-      "expected_open_direction": "HIGHER",
-      "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9389,
-      "call": "HIGHER",
-      "baseline_call": "HIGHER",
-      "confidence": {
-        "level": "Very high",
-        "tested_accuracy": 0.8563718140929535,
-        "tested_n": 20010
-      },
-      "drivers": [
-        {
-          "key": "asia",
-          "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
-          "direction": "up",
-          "weight": 0.464
+          "weight": 0.21
         },
         {
           "key": "us",
           "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
+          "detail": "S&P 500 +1.46% overnight",
           "direction": "up",
-          "weight": 0.331
-        },
-        {
-          "key": "vix",
-          "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
-          "direction": "up",
-          "weight": 0.128
-        }
-      ],
-      "close": {
-        "prob_up": 0.6037,
-        "call": "HIGHER",
-        "baseline_call": "HIGHER",
-        "confidence": {
-          "level": "Moderate",
-          "tested_accuracy": 0.6160872874904847,
-          "tested_n": 15764
-        }
-      }
-    },
-    {
-      "ticker": "BHARTIARTL",
-      "name": "Bharti Airtel",
-      "sector": "General",
-      "available": true,
-      "prev_close": 2038.0,
-      "expected_open_price": 2051.04,
-      "expected_open_direction": "HIGHER",
-      "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9293,
-      "call": "HIGHER",
-      "baseline_call": "HIGHER",
-      "confidence": {
-        "level": "Very high",
-        "tested_accuracy": 0.8563718140929535,
-        "tested_n": 20010
-      },
-      "drivers": [
-        {
-          "key": "asia",
-          "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
-          "direction": "up",
-          "weight": 0.496
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.354
-        },
-        {
-          "key": "vix",
-          "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
-          "direction": "up",
-          "weight": 0.136
-        }
-      ],
-      "close": {
-        "prob_up": 0.5933,
-        "call": "HIGHER",
-        "baseline_call": "HIGHER",
-        "confidence": {
-          "level": "Low",
-          "tested_accuracy": 0.5299228404742488,
-          "tested_n": 63764
-        }
-      }
-    },
-    {
-      "ticker": "LT",
-      "name": "Larsen & Toubro",
-      "sector": "Capital Goods & Defence",
-      "available": true,
-      "prev_close": 4290.0,
-      "expected_open_price": 4316.6,
-      "expected_open_direction": "HIGHER",
-      "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.915,
-      "call": "HIGHER",
-      "baseline_call": "HIGHER",
-      "confidence": {
-        "level": "Very high",
-        "tested_accuracy": 0.8563718140929535,
-        "tested_n": 20010
-      },
-      "drivers": [
-        {
-          "key": "asia",
-          "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
-          "direction": "up",
-          "weight": 0.449
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.321
-        },
-        {
-          "key": "vix",
-          "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
-          "direction": "up",
-          "weight": 0.124
-        }
-      ],
-      "close": {
-        "prob_up": 0.5926,
-        "call": "HIGHER",
-        "baseline_call": "HIGHER",
-        "confidence": {
-          "level": "Low",
-          "tested_accuracy": 0.5299228404742488,
-          "tested_n": 63764
-        }
-      }
-    },
-    {
-      "ticker": "AXISBANK",
-      "name": "Axis Bank",
-      "sector": "Financial Services",
-      "available": true,
-      "prev_close": 1429.7,
-      "expected_open_price": 1438.85,
-      "expected_open_direction": "HIGHER",
-      "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9271,
-      "call": "HIGHER",
-      "baseline_call": "HIGHER",
-      "confidence": {
-        "level": "Very high",
-        "tested_accuracy": 0.8563718140929535,
-        "tested_n": 20010
-      },
-      "drivers": [
-        {
-          "key": "asia",
-          "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
-          "direction": "up",
-          "weight": 0.487
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.348
-        },
-        {
-          "key": "vix",
-          "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
-          "direction": "up",
-          "weight": 0.134
-        }
-      ],
-      "close": {
-        "prob_up": 0.5951,
-        "call": "HIGHER",
-        "baseline_call": "HIGHER",
-        "confidence": {
-          "level": "Low",
-          "tested_accuracy": 0.5299228404742488,
-          "tested_n": 63764
-        }
-      }
-    },
-    {
-      "ticker": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "Financial Services",
-      "available": true,
-      "prev_close": 518.9,
-      "expected_open_price": 522.27,
-      "expected_open_direction": "HIGHER",
-      "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9324,
-      "call": "HIGHER",
-      "baseline_call": "HIGHER",
-      "confidence": {
-        "level": "Very high",
-        "tested_accuracy": 0.8563718140929535,
-        "tested_n": 20010
-      },
-      "drivers": [
-        {
-          "key": "asia",
-          "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
-          "direction": "up",
-          "weight": 0.489
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.349
-        },
-        {
-          "key": "vix",
-          "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
-          "direction": "up",
-          "weight": 0.134
+          "weight": 0.185
         }
       ],
       "close": {
@@ -836,15 +581,15 @@
       }
     },
     {
-      "ticker": "M_M",
-      "name": "Mahindra & Mahindra",
-      "sector": "Automobile",
+      "ticker": "ICICIBANK",
+      "name": "ICICI Bank",
+      "sector": "Financial Services",
       "available": true,
-      "prev_close": 3492.4,
-      "expected_open_price": 3515.1,
+      "prev_close": 1636.3,
+      "expected_open_price": 1645.14,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9306,
+      "prob_up": 0.8598,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -856,27 +601,282 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.496
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.354
+          "weight": 0.516
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.136
+          "weight": 0.228
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.2
         }
       ],
       "close": {
-        "prob_up": 0.5992,
+        "prob_up": 0.5707,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
+    },
+    {
+      "ticker": "BHARTIARTL",
+      "name": "Bharti Airtel",
+      "sector": "General",
+      "available": true,
+      "prev_close": 2002.4,
+      "expected_open_price": 2013.61,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.8711,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.86% on average",
+          "direction": "up",
+          "weight": 0.477
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 17.4 (-14.7%)",
+          "direction": "up",
+          "weight": 0.211
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.185
+        }
+      ],
+      "close": {
+        "prob_up": 0.6052,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Moderate",
+          "tested_accuracy": 0.6160872874904847,
+          "tested_n": 15764
+        }
+      }
+    },
+    {
+      "ticker": "LT",
+      "name": "Larsen & Toubro",
+      "sector": "Capital Goods & Defence",
+      "available": true,
+      "prev_close": 4324.8,
+      "expected_open_price": 4346.86,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.8431,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.86% on average",
+          "direction": "up",
+          "weight": 0.505
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 17.4 (-14.7%)",
+          "direction": "up",
+          "weight": 0.223
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.196
+        }
+      ],
+      "close": {
+        "prob_up": 0.5823,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
+    },
+    {
+      "ticker": "AXISBANK",
+      "name": "Axis Bank",
+      "sector": "Financial Services",
+      "available": true,
+      "prev_close": 1405.4,
+      "expected_open_price": 1413.13,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.8678,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.86% on average",
+          "direction": "up",
+          "weight": 0.488
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 17.4 (-14.7%)",
+          "direction": "up",
+          "weight": 0.216
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.19
+        }
+      ],
+      "close": {
+        "prob_up": 0.5963,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
+    },
+    {
+      "ticker": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "sector": "Financial Services",
+      "available": true,
+      "prev_close": 520.85,
+      "expected_open_price": 523.66,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.8571,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.86% on average",
+          "direction": "up",
+          "weight": 0.525
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 17.4 (-14.7%)",
+          "direction": "up",
+          "weight": 0.232
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.204
+        }
+      ],
+      "close": {
+        "prob_up": 0.5811,
+        "call": "HIGHER",
+        "baseline_call": "HIGHER",
+        "confidence": {
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
+        }
+      }
+    },
+    {
+      "ticker": "M_M",
+      "name": "Mahindra & Mahindra",
+      "sector": "Automobile",
+      "available": true,
+      "prev_close": 3462.0,
+      "expected_open_price": 3480.0,
+      "expected_open_direction": "HIGHER",
+      "model_type": "Pooled Logistic Regression (30 Stocks)",
+      "prob_up": 0.8453,
+      "call": "HIGHER",
+      "baseline_call": "HIGHER",
+      "confidence": {
+        "level": "Very high",
+        "tested_accuracy": 0.8563718140929535,
+        "tested_n": 20010
+      },
+      "drivers": [
+        {
+          "key": "asia",
+          "label": "Asian markets this morning",
+          "detail": "Asian markets opened +0.86% on average",
+          "direction": "up",
+          "weight": 0.513
+        },
+        {
+          "key": "vix",
+          "label": "Market fear (VIX)",
+          "detail": "VIX at 17.4 (-14.7%)",
+          "direction": "up",
+          "weight": 0.226
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.199
+        }
+      ],
+      "close": {
+        "prob_up": 0.5677,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -891,11 +891,11 @@
       "name": "Bajaj Finance",
       "sector": "Financial Services",
       "available": true,
-      "prev_close": 1072.6,
-      "expected_open_price": 1079.46,
+      "prev_close": 1088.0,
+      "expected_open_price": 1093.98,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.927,
+      "prob_up": 0.8642,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -907,27 +907,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.487
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.348
+          "weight": 0.5
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.134
+          "weight": 0.221
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.194
         }
       ],
       "close": {
-        "prob_up": 0.5878,
+        "prob_up": 0.572,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -942,11 +942,11 @@
       "name": "Hindustan Unilever",
       "sector": "Consumer & FMCG",
       "available": true,
-      "prev_close": 2167.0,
-      "expected_open_price": 2180.87,
+      "prev_close": 2177.6,
+      "expected_open_price": 2188.71,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9259,
+      "prob_up": 0.8428,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -958,33 +958,33 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.483
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.345
+          "weight": 0.505
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.133
+          "weight": 0.223
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.196
         }
       ],
       "close": {
-        "prob_up": 0.6028,
+        "prob_up": 0.5709,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
-          "level": "Moderate",
-          "tested_accuracy": 0.6160872874904847,
-          "tested_n": 15764
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
         }
       }
     },
@@ -993,11 +993,11 @@
       "name": "Maruti Suzuki",
       "sector": "Automobile",
       "available": true,
-      "prev_close": 13507.0,
-      "expected_open_price": 13594.8,
+      "prev_close": 13576.0,
+      "expected_open_price": 13646.6,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9302,
+      "prob_up": 0.8499,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1009,27 +1009,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.498
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.356
+          "weight": 0.528
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.137
+          "weight": 0.233
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.205
         }
       ],
       "close": {
-        "prob_up": 0.5952,
+        "prob_up": 0.57,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -1044,11 +1044,11 @@
       "name": "Sun Pharmaceutical",
       "sector": "Healthcare & Pharma",
       "available": true,
-      "prev_close": 2075.0,
-      "expected_open_price": 2088.07,
+      "prev_close": 2170.8,
+      "expected_open_price": 2182.52,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9186,
+      "prob_up": 0.8618,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1060,27 +1060,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.459
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.328
+          "weight": 0.509
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.126
+          "weight": 0.225
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.198
         }
       ],
       "close": {
-        "prob_up": 0.5932,
+        "prob_up": 0.5669,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -1095,11 +1095,11 @@
       "name": "Titan Company",
       "sector": "Consumer Durables",
       "available": true,
-      "prev_close": 4694.6,
-      "expected_open_price": 4724.18,
+      "prev_close": 4662.6,
+      "expected_open_price": 4687.31,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9222,
+      "prob_up": 0.8552,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1111,27 +1111,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.471
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.336
+          "weight": 0.533
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.129
+          "weight": 0.235
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.207
         }
       ],
       "close": {
-        "prob_up": 0.6121,
+        "prob_up": 0.6003,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -1146,11 +1146,11 @@
       "name": "UltraTech Cement",
       "sector": "Capital Goods & Defence",
       "available": true,
-      "prev_close": 12050.0,
-      "expected_open_price": 12128.32,
+      "prev_close": 12119.0,
+      "expected_open_price": 12184.44,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9301,
+      "prob_up": 0.863,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1162,27 +1162,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.498
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.356
+          "weight": 0.504
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.137
+          "weight": 0.223
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.196
         }
       ],
       "close": {
-        "prob_up": 0.5953,
+        "prob_up": 0.5763,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -1197,11 +1197,11 @@
       "name": "NTPC",
       "sector": "Power & Renewables",
       "available": true,
-      "prev_close": 318.0,
-      "expected_open_price": 320.0,
+      "prev_close": 322.55,
+      "expected_open_price": 324.23,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9168,
+      "prob_up": 0.8443,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1213,27 +1213,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.454
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.325
+          "weight": 0.509
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.125
+          "weight": 0.225
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.198
         }
       ],
       "close": {
-        "prob_up": 0.584,
+        "prob_up": 0.5714,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -1248,11 +1248,11 @@
       "name": "Power Grid Corporation of India",
       "sector": "Power & Renewables",
       "available": true,
-      "prev_close": 267.05,
-      "expected_open_price": 268.76,
+      "prev_close": 266.4,
+      "expected_open_price": 267.76,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9267,
+      "prob_up": 0.8372,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1264,27 +1264,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.486
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.347
+          "weight": 0.488
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.134
+          "weight": 0.216
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.19
         }
       ],
       "close": {
-        "prob_up": 0.5915,
+        "prob_up": 0.5633,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -1299,11 +1299,11 @@
       "name": "Oil & Natural Gas Corporation",
       "sector": "Oil, Gas & Energy",
       "available": true,
-      "prev_close": 215.5,
-      "expected_open_price": 216.88,
+      "prev_close": 217.0,
+      "expected_open_price": 218.15,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9299,
+      "prob_up": 0.8504,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1315,33 +1315,33 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.498
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.356
+          "weight": 0.53
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.137
+          "weight": 0.234
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.206
         }
       ],
       "close": {
-        "prob_up": 0.6126,
+        "prob_up": 0.5792,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
-          "level": "Moderate",
-          "tested_accuracy": 0.6160872874904847,
-          "tested_n": 15764
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
         }
       }
     },
@@ -1350,11 +1350,11 @@
       "name": "Bajaj Finserv",
       "sector": "Financial Services",
       "available": true,
-      "prev_close": 1855.0,
-      "expected_open_price": 1866.87,
+      "prev_close": 1860.1,
+      "expected_open_price": 1869.77,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9235,
+      "prob_up": 0.8486,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1366,27 +1366,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.475
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.339
+          "weight": 0.524
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.13
+          "weight": 0.231
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.203
         }
       ],
       "close": {
-        "prob_up": 0.5997,
+        "prob_up": 0.5727,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -1401,11 +1401,11 @@
       "name": "Bharat Electronics",
       "sector": "Capital Goods & Defence",
       "available": true,
-      "prev_close": 423.0,
-      "expected_open_price": 425.66,
+      "prev_close": 419.2,
+      "expected_open_price": 421.34,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9196,
+      "prob_up": 0.8387,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1417,33 +1417,33 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.462
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.33
+          "weight": 0.492
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.127
+          "weight": 0.217
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.191
         }
       ],
       "close": {
-        "prob_up": 0.6047,
+        "prob_up": 0.5813,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
-          "level": "Moderate",
-          "tested_accuracy": 0.6160872874904847,
-          "tested_n": 15764
+          "level": "Low",
+          "tested_accuracy": 0.5299228404742488,
+          "tested_n": 63764
         }
       }
     },
@@ -1452,11 +1452,11 @@
       "name": "Asian Paints",
       "sector": "Consumer Durables",
       "available": true,
-      "prev_close": 2559.4,
-      "expected_open_price": 2575.78,
+      "prev_close": 2536.7,
+      "expected_open_price": 2550.14,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9247,
+      "prob_up": 0.8527,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1468,27 +1468,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.479
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.342
+          "weight": 0.538
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.132
+          "weight": 0.238
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.209
         }
       ],
       "close": {
-        "prob_up": 0.5976,
+        "prob_up": 0.5852,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -1503,11 +1503,11 @@
       "name": "Apollo Hospitals Enterprise",
       "sector": "Healthcare & Pharma",
       "available": true,
-      "prev_close": 9575.5,
-      "expected_open_price": 9635.83,
+      "prev_close": 9628.0,
+      "expected_open_price": 9678.07,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9195,
+      "prob_up": 0.8462,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1519,27 +1519,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.462
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.33
+          "weight": 0.516
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.127
+          "weight": 0.228
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.2
         }
       ],
       "close": {
-        "prob_up": 0.5911,
+        "prob_up": 0.5789,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
@@ -1554,11 +1554,11 @@
       "name": "Cipla",
       "sector": "Healthcare & Pharma",
       "available": true,
-      "prev_close": 1520.5,
-      "expected_open_price": 1529.93,
+      "prev_close": 1589.5,
+      "expected_open_price": 1597.92,
       "expected_open_direction": "HIGHER",
       "model_type": "Pooled Logistic Regression (30 Stocks)",
-      "prob_up": 0.9144,
+      "prob_up": 0.8502,
       "call": "HIGHER",
       "baseline_call": "HIGHER",
       "confidence": {
@@ -1570,27 +1570,27 @@
         {
           "key": "asia",
           "label": "Asian markets this morning",
-          "detail": "Asian markets opened +0.82% on average",
+          "detail": "Asian markets opened +0.86% on average",
           "direction": "up",
-          "weight": 0.448
-        },
-        {
-          "key": "us",
-          "label": "US market overnight",
-          "detail": "S&P 500 +3.19% overnight",
-          "direction": "up",
-          "weight": 0.32
+          "weight": 0.529
         },
         {
           "key": "vix",
           "label": "Market fear (VIX)",
-          "detail": "VIX at 20.4 (-14.3%)",
+          "detail": "VIX at 17.4 (-14.7%)",
           "direction": "up",
-          "weight": 0.123
+          "weight": 0.234
+        },
+        {
+          "key": "us",
+          "label": "US market overnight",
+          "detail": "S&P 500 +1.46% overnight",
+          "direction": "up",
+          "weight": 0.206
         }
       ],
       "close": {
-        "prob_up": 0.5935,
+        "prob_up": 0.5597,
         "call": "HIGHER",
         "baseline_call": "HIGHER",
         "confidence": {
